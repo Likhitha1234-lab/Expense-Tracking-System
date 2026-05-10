@@ -23,6 +23,7 @@ A full-stack Expense Management System developed using **Streamlit**, **FastAPI*
 * Percentage-wise spending analysis
 * Interactive bar charts
 * Expense summary tables
+* Donut charts and line graphs
 
 ---
 
@@ -31,7 +32,7 @@ A full-stack Expense Management System developed using **Streamlit**, **FastAPI*
 * Month-wise expense tracking
 * Monthly expense visualization
 * Dynamic monthly bar charts
-* Ascending month order analytics
+* Monthly trend comparison
 * Monthly expense summary tables
 
 ---
@@ -56,13 +57,14 @@ A full-stack Expense Management System developed using **Streamlit**, **FastAPI*
 * Pandas
 * Requests
 * Pydantic
+* Plotly
 * MySQL Connector
 
 ---
 
 # Project Structure
 
-```text id="v3mfxr"
+```text
 project-expense-tracking/
 │
 ├── backend/
@@ -74,8 +76,13 @@ project-expense-tracking/
 ├── frontend/
 │   ├── app.py
 │   ├── add_update_ui.py
-│   ├── analytics_by_category.py
+│   ├── analytics_ui.py
 │   └── analytics_by_month.py
+│
+├── images/
+│   ├── dashboard.png
+│   ├── analytics.png
+│   └── monthly.png
 │
 ├── tests/
 │
@@ -89,7 +96,7 @@ project-expense-tracking/
 
 ## Clone Repository
 
-```bash id="i0ynx0"
+```bash
 git clone <repository-url>
 cd project-expense-tracking
 ```
@@ -98,13 +105,13 @@ cd project-expense-tracking
 
 ## Create Virtual Environment
 
-```bash id="yztgmx"
+```bash
 python -m venv venv
 ```
 
 ### Activate Virtual Environment (Windows)
 
-```bash id="5jljlwm"
+```bash
 venv\Scripts\activate
 ```
 
@@ -112,7 +119,7 @@ venv\Scripts\activate
 
 ## Install Dependencies
 
-```bash id="58t7iu"
+```bash
 pip install -r requirements.txt
 ```
 
@@ -122,7 +129,7 @@ pip install -r requirements.txt
 
 ## Create Database
 
-```sql id="z8n9r8"
+```sql
 CREATE DATABASE expense_manager;
 ```
 
@@ -130,7 +137,7 @@ CREATE DATABASE expense_manager;
 
 ## Create Expenses Table
 
-```sql id="tjlwm8"
+```sql
 USE expense_manager;
 
 CREATE TABLE expenses (
@@ -150,19 +157,19 @@ CREATE TABLE expenses (
 
 Navigate to backend folder:
 
-```bash id="p5t7yn"
+```bash
 cd backend
 ```
 
 Run FastAPI server:
 
-```bash id="4njjlwm"
+```bash
 uvicorn server:app --reload
 ```
 
 Backend URL:
 
-```text id="1rgkpi"
+```text
 http://127.0.0.1:8000
 ```
 
@@ -174,19 +181,19 @@ Open another terminal.
 
 Navigate to frontend folder:
 
-```bash id="jjlwm5"
+```bash
 cd frontend
 ```
 
 Run Streamlit app:
 
-```bash id="bhjlwm"
+```bash
 streamlit run app.py
 ```
 
 Frontend URL:
 
-```text id="5yjlwm"
+```text
 http://localhost:8501
 ```
 
@@ -196,7 +203,7 @@ http://localhost:8501
 
 ## Get Expenses By Date
 
-```http id="jlwm8s"
+```http
 GET /expenses/{expense_date}
 ```
 
@@ -204,7 +211,7 @@ GET /expenses/{expense_date}
 
 ## Add/Update Expenses
 
-```http id="jlwmq2"
+```http
 POST /expenses/{expense_date}
 ```
 
@@ -212,13 +219,13 @@ POST /expenses/{expense_date}
 
 ## Analytics By Category
 
-```http id="1e1g2w"
+```http
 POST /analytics/
 ```
 
 Example Request Body:
 
-```json id="jlwm9u"
+```json
 {
     "start_date": "2024-08-01",
     "end_date": "2024-08-31"
@@ -229,7 +236,7 @@ Example Request Body:
 
 ## Analytics By Months
 
-```http id="7jlwmq"
+```http
 GET /monthly_analytics/
 ```
 
@@ -237,20 +244,32 @@ GET /monthly_analytics/
 
 # Screenshots
 
-## Add/Update Expenses
+## 🏠 Add/Update Expenses
+
+![Dashboard](images/dashboard.png)
 
 * Dynamic expense form
 * Date-wise expense management
 
-## Analytics By Category
+---
+
+## 📊 Analytics By Category
+
+![Analytics](images/analytics.png)
 
 * Percentage-based category analysis
 * Expense comparison charts
+* Interactive donut chart and line graph
 
-## Analytics By Months
+---
+
+## 📅 Analytics By Months
+
+![Monthly Analytics](images/monthly.png)
 
 * Month-wise expense visualization
 * Monthly bar chart analytics
+* Monthly trend comparison
 
 ---
 
@@ -259,20 +278,9 @@ GET /monthly_analytics/
 * User Authentication
 * Budget Tracking
 * Expense Deletion
-* Pie Charts
 * PDF/CSV Export
 * Cloud Deployment
 * Docker Support
 * CI/CD Integration
 
 ---
-
-# Author
-
-Likhitha N
-
----
-
-# License
-
-This project is developed for educational and learning purposes.

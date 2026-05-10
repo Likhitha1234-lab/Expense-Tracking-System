@@ -1,11 +1,14 @@
 import streamlit as st
 import requests
 import pandas as pd
+import plotly.express as px
 
 API_URL = "http://127.0.0.1:8000"
 
 
 def analytics_months_tab():
+
+    st.subheader("📅 Monthly Analytics")
 
     response = requests.get(
         f"{API_URL}/monthly_analytics/"
@@ -16,19 +19,67 @@ def analytics_months_tab():
     df = pd.DataFrame(data)
 
     df = df.rename(columns={
-        "month": "Month Name",
-        "total": "Total"
+        "month": "Month",
+        "total": "Total Spent"
     })
 
-    df_chart = df.set_index("Month Name")
-    st.subheader("📅 Monthly Expense Overview")
-    st.markdown("Track monthly spending trends.")
+    # TWO COLUMNS
+    col1, col2 = st.columns(2)
 
-    st.bar_chart(
-        df_chart["Total"],
-        width="stretch"
+    # LINE CHART
+    with col1:
+
+        st.subheader("📈 Monthly Trend")
+
+        fig_line = px.line(
+            df,
+            x="Month",
+            y="Total Spent",
+            markers=True
+        )
+
+        fig_line.update_layout(
+            paper_bgcolor="#ede9fe",
+            plot_bgcolor="#ddd6fe",
+            font_color="#4b0082",
+            height=400
+        )
+
+        st.plotly_chart(
+            fig_line,
+            use_container_width=True
+        )
+
+    # BAR CHART
+    with col2:
+
+        st.subheader("📊 Monthly Comparison")
+
+        fig_bar = px.bar(
+            df,
+            x="Month",
+            y="Total Spent",
+            color="Month",
+            text_auto=True
+        )
+
+        fig_bar.update_layout(
+            paper_bgcolor="#ede9fe",
+            plot_bgcolor="#ddd6fe",
+            font_color="#4b0082",
+            height=400,
+            showlegend=False
+        )
+
+        st.plotly_chart(
+            fig_bar,
+            use_container_width=True
+        )
+
+    # TABLE
+    st.subheader("📋 Monthly Breakdown")
+
+    st.dataframe(
+        df,
+        use_container_width=True
     )
-
-    df["Total"] = df["Total"].astype(float).map("{:.2f}".format)
-
-    st.dataframe(df, use_container_width=True)

@@ -134,3 +134,144 @@
 2026-05-09 19:20:56,514 - INFO - Fetching expenses for date: 2024-08-01
 2026-05-09 19:20:56,545 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-08-31
 2026-05-09 19:20:56,632 - INFO - Fetching monthly expense summary
+2026-05-10 11:06:25,030 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:06:25,126 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-08-31
+2026-05-10 11:06:26,346 - INFO - Fetching monthly expense summary
+2026-05-10 11:11:01,648 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:11:01,710 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:11:02,045 - INFO - Fetching monthly expense summary
+2026-05-10 11:12:58,177 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:12:58,215 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:12:58,355 - INFO - Fetching monthly expense summary
+2026-05-10 11:22:58,796 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:22:58,836 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-08-31
+2026-05-10 11:22:59,119 - INFO - Fetching monthly expense summary
+2026-05-10 11:24:12,313 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:24:12,352 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:24:12,512 - INFO - Fetching monthly expense summary
+2026-05-10 11:24:56,531 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:24:56,582 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:24:56,818 - INFO - Fetching monthly expense summary
+2026-05-10 11:25:39,955 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:25:40,003 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:25:40,189 - INFO - Fetching monthly expense summary
+2026-05-10 11:26:27,224 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:26:27,252 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:26:27,418 - INFO - Fetching monthly expense summary
+2026-05-10 11:28:12,823 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:28:12,872 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:28:13,066 - INFO - Fetching monthly expense summary
+2026-05-10 11:48:37,625 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 11:48:37,670 - INFO - Deleting expenses for date: 2024-08-01
+2026-05-10 11:48:37,711 - INFO - Inserting expense: 2024-08-01, 1227.0, Rent, Monthly rent payment
+2026-05-10 11:48:37,719 - INFO - Inserting expense: 2024-08-01, 300.0, Shopping, Groceries for the week
+2026-05-10 11:48:37,729 - INFO - Inserting expense: 2024-08-01, 1200.0, Food, Monthly rent payment
+2026-05-10 11:48:37,747 - INFO - Inserting expense: 2024-08-01, 300.0, Entertainment, Groceries for the week
+2026-05-10 11:48:37,775 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 11:48:38,086 - INFO - Fetching monthly expense summary
+2026-05-10 12:09:23,345 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 12:09:23,418 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 12:09:23,763 - INFO - Fetching monthly expense summary
+2026-05-10 12:11:47,071 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 12:11:47,131 - INFO - Deleting expenses for date: 2024-08-01
+2026-05-10 12:11:47,162 - INFO - Inserting expense: 2024-08-01, 1227.0, Rent, Monthly rent payment
+2026-05-10 12:11:47,174 - INFO - Inserting expense: 2024-08-01, 300.0, Shopping, Groceries for the week
+2026-05-10 12:11:47,184 - INFO - Inserting expense: 2024-08-01, 1200.0, Food, Monthly rent payment
+2026-05-10 12:11:47,196 - INFO - Inserting expense: 2024-08-01, 300.0, Entertainment, Groceries for the week
+2026-05-10 12:11:47,217 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 12:11:47,512 - INFO - Fetching monthly expense summary
+2026-05-10 13:54:27,944 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 13:54:28,014 - INFO - Deleting expenses for date: 2024-08-01
+2026-05-10 13:54:28,041 - INFO - Inserting expense: 2024-08-01, 1227.0, Rent, Monthly rent payment
+2026-05-10 13:54:28,052 - INFO - Inserting expense: 2024-08-01, 300.0, Shopping, Groceries for the week
+2026-05-10 13:54:28,061 - INFO - Inserting expense: 2024-08-01, 1200.0, Food, Monthly rent payment
+2026-05-10 13:54:28,069 - INFO - Inserting expense: 2024-08-01, 300.0, Entertainment, Groceries for the week
+2026-05-10 13:54:28,086 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 13:54:28,322 - INFO - Fetching monthly expense summary
+2026-05-10 14:00:27,193 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 14:00:27,222 - INFO - Deleting expenses for date: 2024-08-01
+2026-05-10 14:00:27,245 - INFO - Inserting expense: 2024-08-01, 1227.0, Rent, Monthly rent payment
+2026-05-10 14:00:27,254 - INFO - Inserting expense: 2024-08-01, 300.0, Shopping, Groceries for the week
+2026-05-10 14:00:27,262 - INFO - Inserting expense: 2024-08-01, 1200.0, Food, Monthly rent payment
+2026-05-10 14:00:27,279 - INFO - Inserting expense: 2024-08-01, 300.0, Entertainment, Groceries for the week
+2026-05-10 14:00:27,296 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:00:27,438 - INFO - Fetching monthly expense summary
+2026-05-10 14:03:54,168 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 14:03:54,197 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:03:54,360 - INFO - Fetching monthly expense summary
+2026-05-10 14:04:08,285 - INFO - Fetching expenses for date: 2024-08-10
+2026-05-10 14:04:08,327 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:04:08,472 - INFO - Fetching monthly expense summary
+2026-05-10 14:09:55,637 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 14:09:55,673 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:09:55,841 - INFO - Fetching monthly expense summary
+2026-05-10 14:10:35,243 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 14:10:35,275 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:10:35,435 - INFO - Fetching monthly expense summary
+2026-05-10 14:14:05,300 - INFO - Fetching expenses for date: 2024-08-10
+2026-05-10 14:14:05,337 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:14:05,501 - INFO - Fetching monthly expense summary
+2026-05-10 14:18:21,384 - INFO - Fetching expenses for date: 2024-08-01
+2026-05-10 14:18:21,434 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:18:21,599 - INFO - Fetching monthly expense summary
+2026-05-10 14:18:27,911 - INFO - Fetching expenses for date: 2024-08-15
+2026-05-10 14:18:27,946 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:18:28,083 - INFO - Fetching monthly expense summary
+2026-05-10 14:18:44,298 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:18:44,333 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:18:44,468 - INFO - Fetching monthly expense summary
+2026-05-10 14:23:33,677 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:23:33,717 - INFO - Deleting expenses for date: 2024-08-20
+2026-05-10 14:23:33,725 - INFO - Inserting expense: 2024-08-20, 3000.0, Rent, Online course subscription
+2026-05-10 14:23:33,746 - INFO - Inserting expense: 2024-08-20, 2000.0, Food, Dinner with friends
+2026-05-10 14:23:33,753 - INFO - Inserting expense: 2024-08-20, 1500.0, Other, Electricity bill payment
+2026-05-10 14:23:33,774 - INFO - Inserting expense: 2024-08-20, 500.0, Entertainment, Weekend Movie Tickets
+2026-05-10 14:23:33,782 - INFO - Inserting expense: 2024-08-20, 2500.0, Shopping, Purchasing a saree
+2026-05-10 14:23:33,795 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:23:33,948 - INFO - Fetching monthly expense summary
+2026-05-10 14:24:05,779 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:24:05,811 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-31
+2026-05-10 14:24:05,948 - INFO - Fetching monthly expense summary
+2026-05-10 14:24:11,494 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:24:11,536 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-20
+2026-05-10 14:24:11,682 - INFO - Fetching monthly expense summary
+2026-05-10 14:30:47,319 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:30:47,349 - INFO - Fetching monthly expense summary
+2026-05-10 14:30:53,497 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:30:53,544 - INFO - Deleting expenses for date: 2024-08-20
+2026-05-10 14:30:53,576 - INFO - Inserting expense: 2024-08-20, 3000.0, Rent, Online course subscription
+2026-05-10 14:30:53,590 - INFO - Inserting expense: 2024-08-20, 2000.0, Food, Dinner with friends
+2026-05-10 14:30:53,602 - INFO - Inserting expense: 2024-08-20, 1500.0, Other, Electricity bill payment
+2026-05-10 14:30:53,613 - INFO - Inserting expense: 2024-08-20, 500.0, Entertainment, Weekend Movie Tickets
+2026-05-10 14:30:53,627 - INFO - Inserting expense: 2024-08-20, 2500.0, Shopping, Purchasing a saree
+2026-05-10 14:30:53,652 - INFO - Fetching monthly expense summary
+2026-05-10 14:31:01,075 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:31:01,154 - INFO - Fetching monthly expense summary
+2026-05-10 14:31:06,643 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:31:06,703 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-12-20
+2026-05-10 14:31:06,968 - INFO - Fetching monthly expense summary
+2026-05-10 14:31:28,768 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:31:28,856 - INFO - Fetching monthly expense summary
+2026-05-10 14:31:39,134 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:31:39,204 - INFO - Fetching monthly expense summary
+2026-05-10 14:31:41,022 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:31:41,078 - INFO - Fetching expense summary from start:2024-08-20 to end:2024-08-20
+2026-05-10 14:31:41,412 - INFO - Fetching monthly expense summary
+2026-05-10 14:31:57,787 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:31:57,841 - INFO - Fetching monthly expense summary
+2026-05-10 14:32:00,178 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:32:00,232 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-08-20
+2026-05-10 14:32:00,480 - INFO - Fetching monthly expense summary
+2026-05-10 14:33:25,071 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:33:25,174 - INFO - Deleting expenses for date: 2024-08-20
+2026-05-10 14:33:25,205 - INFO - Inserting expense: 2024-08-20, 3000.0, Rent, Online course subscription
+2026-05-10 14:33:25,217 - INFO - Inserting expense: 2024-08-20, 2000.0, Food, Dinner with friends
+2026-05-10 14:33:25,227 - INFO - Inserting expense: 2024-08-20, 1500.0, Other, Electricity bill payment
+2026-05-10 14:33:25,237 - INFO - Inserting expense: 2024-08-20, 500.0, Entertainment, Weekend Movie Tickets
+2026-05-10 14:33:25,246 - INFO - Inserting expense: 2024-08-20, 2500.0, Shopping, Purchasing a saree
+2026-05-10 14:33:25,272 - INFO - Fetching monthly expense summary
+2026-05-10 14:33:46,053 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:33:46,124 - INFO - Fetching monthly expense summary
+2026-05-10 14:33:48,504 - INFO - Fetching expenses for date: 2024-08-20
+2026-05-10 14:33:48,562 - INFO - Fetching expense summary from start:2024-08-01 to end:2024-08-20
+2026-05-10 14:33:48,808 - INFO - Fetching monthly expense summary

@@ -3,128 +3,119 @@ from add_update_ui import add_update_tab
 from analytics_ui import analytics_tab
 from analytics_by_month import analytics_months_tab
 
-# Page Configuration
+# PAGE CONFIG
 st.set_page_config(
-    page_title="Expense Management System",
-    page_icon="💜",
+    page_title="Expense Tracking System",
+    page_icon="📊",
     layout="wide"
 )
 
-# Custom CSS
+# CUSTOM CSS
 st.markdown("""
 <style>
 
-/* Main Background */
+/* Main App Background */
 .stApp {
-    background: linear-gradient(to right, #f3e8ff, #ede9fe);
+    background: linear-gradient(to right, #f5edff, #efe4ff);
+    color: #4b0082;
 }
 
-/* Title */
-h1 {
-    color: #5b21b6;
-    text-align: center;
+/* Main Container */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #6a0dad;
     font-weight: bold;
-    padding-bottom: 10px;
 }
 
 /* Tabs */
 .stTabs [data-baseweb="tab"] {
-    background-color: #ede9fe;
-    color: #5b21b6;
-    font-size: 18px;
+    background-color: #e9d5ff;
+    color: #6b21a8;
     border-radius: 12px;
+    margin-right: 8px;
     padding: 10px 20px;
-    margin-right: 5px;
+    font-size: 16px;
     font-weight: 600;
 }
 
 .stTabs [aria-selected="true"] {
-    background-color: #c4b5fd;
+    background-color: #c084fc;
     color: white;
 }
 
 /* Buttons */
 .stButton > button {
-    background-color: #7c3aed;
+    background: linear-gradient(to right, #c084fc, #a855f7);
     color: white;
-    border-radius: 12px;
     border: none;
-    height: 45px;
-    width: 100%;
-    font-size: 16px;
+    border-radius: 12px;
     font-weight: bold;
+    height: 45px;
     transition: 0.3s;
 }
 
 .stButton > button:hover {
-    background-color: #6d28d9;
+    background: linear-gradient(to right, #a855f7, #9333ea);
     color: white;
 }
 
-/* Input Boxes */
+/* Inputs */
 .stTextInput input,
 .stNumberInput input,
 .stDateInput input,
 textarea {
+    background-color: white !important;
+    color: #4b0082 !important;
     border-radius: 10px !important;
     border: 2px solid #d8b4fe !important;
 }
 
-/* Select Box */
+/* Selectbox */
 .stSelectbox div[data-baseweb="select"] {
+    background-color: white;
     border-radius: 10px;
     border: 2px solid #d8b4fe;
 }
 
-/* Tables */
-[data-testid="stTable"] {
-    background-color: white;
-    border-radius: 12px;
-    padding: 10px;
+/* Metric Cards */
+[data-testid="metric-container"] {
+    background: #ffffff;
+    border: 1px solid #e9d5ff;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0px 4px 12px rgba(168, 85, 247, 0.15);
 }
 
-/* Dataframe */
+/* Tables */
 [data-testid="stDataFrame"] {
     background-color: white;
-    border-radius: 12px;
+    border-radius: 16px;
     padding: 10px;
-}
-
-/* Cards / Containers */
-div.block-container {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-}
-
-/* Subheaders */
-h2, h3 {
-    color: #6d28d9;
-}
-
-/* Success Message */
-.stSuccess {
-    border-radius: 10px;
 }
 
 /* Sidebar */
 section[data-testid="stSidebar"] {
-    background-color: #ede9fe;
+    background: #f3e8ff;
 }
 
 </style>
 """, unsafe_allow_html=True)
 
-# Main Title
-st.title("💜 Expense Management System")
+# TITLE
+st.title("💸Expense Tracking System")
 
-# Tabs
+# TABS
 tab1, tab2, tab3 = st.tabs([
-    "➕ Add / Update",
+    "➕ Add Expense",
     "📊 Analytics",
     "📅 Monthly Analytics"
 ])
 
-# Tab Contents
 with tab1:
     add_update_tab()
 
